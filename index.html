@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Valentine</title>
+    
+    <!-- LIBRARIES -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500&display=swap" rel="stylesheet">
+
+    <!-- STYLES (CSS) -->
+     <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- UI ELEMENTS (HTML) -->
+    <div id="loading-screen">
+        <div id="loader-canvas-container"></div>
+        <div class="loader-text">Impatient much?</div>
+    </div>
+
+    <button id="prevBtn" class="nav-btn left-1 md:left-4" aria-label="Previous Theme">
+        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M15 19l-7-7 7-7"></path></svg>
+    </button>
+
+    <button id="nextBtn" class="nav-btn right-1 md:right-4" aria-label="Next Theme">
+        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M9 5l7 7-7 7"></path></svg>
+    </button>
+
+    <div id="ui-layer">
+        <div id="instruction" class="sleek-text">
+            Spin as much as you love me to open my heart!!!!
+        </div>
+    </div>
+
+    <div id="canvas-container"></div>
+
+    <!-- LOGIC (JavaScript) -->
+    <script src="script.js"></script>
+</body>
+</html>
